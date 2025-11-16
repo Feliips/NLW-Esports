@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Esport</title>
+</head>
+<body>
+    <header>
+        <img src="./assets/logo.png" alt="Logo do Site " srcset="">
+    </header>
+    <main>
+        <section>
+            <div>
+                <h2>Assistente de Meta para Jogos</h2>
+                <p>Escolha um jogo, insira sua chave de API Gemini e tire dúvidas sobre estratégias, builds, táticas e dicas com base no patch atual. A IA especializada responde de forma objetiva e atualizada, com foco no meta competitivo.</p>
+
+                <form id="form" action="">
+                    <input id="apiKey" type="password" placeholder="Informe a chave da API" required >
+                    <select id="gameSelect">
+                        <option value="">Selecione um jogo</option>
+                        <option value="Valorant">Valorant</option>
+                        <option value="FreeFire">Free Fire</option>
+                        <option value="CSGO">CS:GO</option>
+                        <option value="COD"> Call of Duty</option>
+                        <option value="LeagueOfLegends">League of Legends</option>
+                        <option value="Dota2">Dota 2</option>
+                        <option value="Fortnite">Fortnite</option>
+                        <option value="ApexLegends">Apex Legends</option>
+                        <option value="Overwatch">Overwatch</option>
+                        <option value="PUBG">PUBG</option>
+                        <option value="RainbowSix">Rainbow Six</option>
+                        <option value="Fifa">Fifa</option>
+                    </select>
+                    <input id="question" type="text" placeholder="Faça sua pergunta">
+                    <button id="askButton">Perguntar</button>
+                </form>
+
+                <div id="aiResponse">
+                    <div class="response-content">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://unpkg.com/showdown/dist/showdown.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
